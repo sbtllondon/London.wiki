@@ -1,0 +1,3 @@
+The course has been developed to help learners who are interested in pursuing a career in a business-related field. The course aims to foster both academic and professional growth, enabling you to realise their potential and contribute to various organisations. This diploma focuses on equipping you with the necessary cyber security skills sought after by organisations worldwide. It also prepares learners for advanced cyber security roles and provides a pathway to Level 5 Cyber Security Degree programs.
+
+Read more: 
