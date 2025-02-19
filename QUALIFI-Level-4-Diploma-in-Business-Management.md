@@ -1,0 +1,5 @@
+# QUALIFI Level 4 Diploma in Business Management
+
+The Level 4 Diploma in Business Management has been meticulously created to cater to the needs of current and upcoming business managers. The course is intended not only to develop the individuals but also to provide recognition and professionalism upon the management sectors. By pursuing this course, you can aim for a more comprehensive understanding of the business world and further their careers to reach senior positions. The course encompasses a diverse range of modules, including Communications in Organisations, Leadership and the Organisation, Financial Awareness, Managing Change, Business Operations, and Developing Teams. This comprehensive curriculum is designed to equip you with the knowledge and skills necessary to thrive in the dynamic and challenging field of business management.
+
+Read more: https://sbusinesslondon.ac.uk/courses/qualifi-level-4-diploma-in-business-management
