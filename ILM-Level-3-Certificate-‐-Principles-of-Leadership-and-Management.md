@@ -1,0 +1,3 @@
+# ILM Level 3 Certificate in Principles of Leadership and Management
+
+The [ILM Level 3 Certificate in Principles of Leadership and Management](https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-principles-of-leadership-and-management) course is designed specifically for individuals who are new to or interested in entering the field of junior management. This comprehensive course provides you with the foundational skills and knowledge required to effectively manage responsibilities associated with leadership and management roles. By enrolling in this course, you will have the opportunity to develop essential competencies that will not only help you navigate the challenges of management, but also help you in your personal growth as leaders.
