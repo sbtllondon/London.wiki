@@ -1,0 +1,3 @@
+# ILM Level 4 NVQ Diploma in management
+
+The [ILM Level 4 NVQ Diploma in Management](https://sbusinesslondon.ac.uk/courses/ilm-level-4-nvq-diploma-in-management) is designed for experienced managers transitioning into middle management positions within their organisations. These managers are tasked with overseeing and optimising operational processes while taking on a reduced role in day-to-day line management duties. This comprehensive course is meticulously designed to equip managers with the advanced knowledge and skills essential for assuming higher-level responsibilities, including strategic planning and the successful implementation of organisational changes.
