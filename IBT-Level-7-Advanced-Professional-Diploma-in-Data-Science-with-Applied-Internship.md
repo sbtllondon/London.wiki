@@ -1,0 +1,3 @@
+# IBT Level 7 Advanced Professional Diploma in Data Science with Applied Internship
+
+The Level 7 Advanced Professional Diploma in Data Science with Applied Internship is designed for professionals seeking to enhance their expertise in data science while gaining practical experience in a real-world setting. This course encompasses a comprehensive range of topics essential for mastering data science, including deep learning, time series analysis, cloud computing, and data mining, and uniquely integrates an internship component that allows you to apply theoretical knowledge to live industry projects.
