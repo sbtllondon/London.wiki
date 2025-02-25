@@ -1,0 +1,7 @@
+# QUALIFI Level 7 Diploma in Business Strategy
+
+The Level 7 Diploma in Business Strategy is designed to challenge learners to thoroughly assess, question, and integrate a broad array of current management tools, techniques, and models. The focus is specifically on those management concepts and models that are most pertinent to the modern business landscape.
+
+The course encompasses all primary business functions and examines their interrelation and integration. The modules offer a comprehensive study of fundamental organisational management issues that play a role in strategic decision-making, planning, and facilitating the achievement of an organisation's strategic goals and objectives. Moreover, this course will empower you to evolve into an independent, self-directed learner, equipped with the necessary tools and motivation to pursue ongoing learning, growth, and reflective practice throughout their professional journeys. The Level 7 Business Strategy aims to cultivate the knowledge, understanding, and skills required to navigate the complexities of management within a business context and to nurture the ability to lead organisational change.
+
+Read more: https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-business-strategy-project-management
