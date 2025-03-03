@@ -1,0 +1,5 @@
+# Diploma in information technology
+
+The primary objective of the Qualifi Level 3 Diploma in Information Technology is to furnish learners with the essential skills and knowledge required for successful employment within the IT sector or for further advancement in their academic pursuits. This course has been accurately crafted to ensure that you will gain a comprehensive understanding of the industry while acquiring contemporary skills and best practices in areas such as computer systems, networks, coding, website development, mobile communications, cyber security, and leveraging social media for business purposes.
+
+Read more:[https://sbusinesslondon.ac.uk/courses/qualifi-level-3-diploma-in-information-technology](https://sbusinesslondon.ac.uk/courses/qualifi-level-3-diploma-in-information-technology)
