@@ -1,0 +1,7 @@
+#  Diploma in Risk Management
+
+The [QUALIFI Level 7 Diploma in Risk Management](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-risk-management) is an extensive program specifically crafted to provide learners with the essential skills and knowledge required to proficiently handle risks within organisations. Throughout the course, you will delve into a wide array of topics, encompassing ISO standard 'harmonisation' programs, organisational strategy and risk plans, contemporary concerns within CSR risk management systems, and available options for risk financing within an organisation.
+
+Furthermore, you will master the assessment of diverse tools to gauge an organisation’s market position and develop a comprehensive risk management plan to mitigate potential risks. The course also delves into mathematical models such as VaR, CVaR, and EVaR, and educates you on crafting a research proposal for a chosen risk management-related topic. Successfully completing this diploma paves the way for further study or employment opportunities in the field of risk management.
+
+Read more: [https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-risk-management](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-risk-management)
