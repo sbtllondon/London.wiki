@@ -1,0 +1,5 @@
+# Level 5 Management
+
+The [Level 5 Diploma in Business Management](https://sbusinesslondon.ac.uk/courses/qualifi-level-5-diploma-in-business-management) is designed to cater to the needs of current and upcoming business managers. The course is intended not only to develop the individuals but also to provide recognition and professionalism upon the management sectors. By pursuing this course, you can aim for a more comprehensive understanding of the business world and further their careers to reach senior positions.
+
+The course addresses complex and challenging organisational issues and opportunities, providing a real-world and action-based approach to develop and test your workplace experience and abilities. You will have the opportunity to make judgments, offer creative solutions, and respond effectively to organisational challenges.
