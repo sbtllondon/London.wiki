@@ -1,0 +1,7 @@
+# Health and social care level 7
+
+The [QUALIFI Level 7 Diploma in Health and Social Care](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-health-and-social-care) is meticulously designed to provide a comprehensive and advanced skill set for professionals operating within the health and social care sector. The course is particularly tailored for individuals looking to immerse themselves in a profound understanding of policy formulation, management theory, and practical implementation within the industry. It summarises a holistic approach to addressing the various challenges encountered by professionals, service users, and policymakers, imparting you with a blend of both theoretical knowledge and hands-on skills vital for proficient management in hospital and social care settings.
+
+Through a seamless integration of theoretical insights and real-world application, the course emphasises essential areas such as leadership at health and social care sector, managing people and finance, various strategies and policies and how to conduct a research effectively. It caters specifically to seasoned professionals who are eager to propel their careers within health care administration or management, offering a unique opportunity for personal and professional growth within the dynamic health and social care landscape.
+
+Read more: [https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-health-and-social-care](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-health-and-social-care)
