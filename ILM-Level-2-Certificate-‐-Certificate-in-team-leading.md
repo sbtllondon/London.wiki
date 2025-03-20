@@ -1,0 +1,5 @@
+[ILM Level 2 Certificate in Team Leading ](https://sbusinesslondon.ac.uk/courses/ilm-level-2-certificate-in-team-leading)course is designed to provide new and aspiring team leaders with a thorough understanding of the leadership role and its wide-ranging responsibilities. As a widely accepted and nationally recognised course, it is an ideal platform to start your journey towards a successful leadership career.
+
+This course aims to provide a thorough understanding of core team-leading competencies, such as communication, motivation, and performance management, while also looking into the specific areas of leadership relevant to your workplace context.
+
+Through an extensive selection of modules you will have the flexibility to tailor your learning experience to align with your career aspirations and professional development goals.
