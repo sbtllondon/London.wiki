@@ -1,0 +1,3 @@
+# ILM Level 3 Certificate in Leadership
+
+The [ILM Level 3 Certificate in Leadership](https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-leadership-and-management) is a comprehensive course that offers an in-depth exploration of various leadership styles and their effects on individuals. This course is tailored for those with some management experience who are seeking to enhance their leadership skills. By studying this course, you will have the opportunity to evaluate and understand your own leadership styles by collecting feedback from your teams. In addition to this, you will also develop some crucial soft skills that empower you to cultivate more positive and productive teams.
