@@ -1,0 +1,5 @@
+The OTHM Level 4 Diploma in Logistics and Supply Chain Management is designed to provide learners with a solid foundation in the essential knowledge and skills required to pursue a career in the logistics and supply chain management sector. This course offers an understanding of various roles within the industry, preparing you to work in different capacities across the field.
+
+Throughout the course, you will explore key topics such as logistics and the business environment, where you will learn to navigate the complexities of modern supply chains. You will also delve into operations management, allowing you to oversee and optimise the flow of goods and services. Additionally, the course covers effective performance, planning, and accountability, equipping you with the skills to manage resources and meet organisational goals.
+
+Read more: https://sbusinesslondon.ac.uk/courses/othm-level-4-diploma-in-logistics-and-supply-chain-management
