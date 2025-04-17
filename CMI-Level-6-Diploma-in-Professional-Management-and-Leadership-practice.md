@@ -1,0 +1,3 @@
+The CMI Level 6 Diploma in Professional Management and Leadership Practice is designed for individuals wishing to develop their professional and leadership skills and who will have the knowledge, skills and behaviours to drive business activities in a senior management and leadership role.
+
+Read more: https://sbusinesslondon.ac.uk/courses/cmi-level-6-diploma-in-professional-management-and-leadership-practice
