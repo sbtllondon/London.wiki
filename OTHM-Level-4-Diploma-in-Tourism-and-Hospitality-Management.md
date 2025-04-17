@@ -1,0 +1,5 @@
+The [OTHM Level 4 Diploma in Tourism and Hospitality Management](https://sbusinesslondon.ac.uk/courses/othm-level-4-diploma-in-tourism-and-hospitality-management) provides learners with a solid foundation for a career in the tourism and hospitality industry. This course is designed to ensure that each learner is well-prepared for the professional environment: a knowledgeable, independent thinker with an understanding of key principles and practices within tourism and hospitality, capable of adapting to diverse contexts.
+
+The course offers a blend of theoretical and practical content, covering essential topics such as academic and research skills, the tourism and hospitality business environment, industry development, services marketing, consumer behaviour, sustainability in tourism and hospitality, and event management. You will gain insights into the tourism and hospitality sector dynamics, laying a solid foundation for further study and career development.
+
+Read more: https://sbusinesslondon.ac.uk/courses/othm-level-4-diploma-in-tourism-and-hospitality-management
