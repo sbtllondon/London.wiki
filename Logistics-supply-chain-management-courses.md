@@ -1,0 +1,3 @@
+# Logistics supply chain management courses
+
+A [logistics management course](https://sbusinesslondon.ac.uk/topics/logistics-and-supply-chain-management) aims to equip students with the know-how and abilities to handle the movement of goods, services, and data across the supply chain . This program gives learners the tools to oversee and improve the entire process from start to finish, such as the skills to manage supply chains, reduce costs and increase efficiency. These [courses ](https://sbusinesslondon.ac.uk/courses)cover inventory management, transportation, logistics strategy and more to provide you with a competitive edge in the logistics industry. More expertise means better job opportunities and the ability to drive business success.
