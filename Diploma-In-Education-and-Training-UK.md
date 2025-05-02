@@ -1,0 +1,3 @@
+# Diploma In Education and Training UK
+
+[Education and training](https://sbusinesslondon.ac.uk/topics/education-and-training-courses) courses aim to boost teaching skills and know-how. They get people ready to teach well by covering ways to instruct, create lessons, manage classrooms, and understand how people learn. These [courses ](https://sbusinesslondon.ac.uk/courses)matter for those who want to teach or train others. They give you the basics you need to provide top-notch education and training programmes.
