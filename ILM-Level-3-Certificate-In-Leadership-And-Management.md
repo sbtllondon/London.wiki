@@ -1,0 +1,3 @@
+The [ILM Level 3 Certificate In Leadership And Management](https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-leadership-and-management) course is perfect for individuals who have management responsibilities but lack formal training and are committed to enhancing their skills. The course is especially beneficial for team leaders looking to advance to the next management level and managers who must guide their teams through organisational changes, budget reductions, or other challenging situations.
+
+Read more: [https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-leadership-and-management](https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-leadership-and-management)
