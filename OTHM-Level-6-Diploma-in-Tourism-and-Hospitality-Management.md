@@ -1,0 +1,5 @@
+The [OTHM Level 6 Diploma in Tourism and Hospitality Management](https://sbusinesslondon.ac.uk/courses/othm-level-6-diploma-in-tourism-and-hospitality-management) course aims to develop your management knowledge and skills within the tourism and hospitality industry. This course helps you critically evaluate contemporary knowledge and theories and propose solutions to complex management problems.
+
+The course covers several modules, allowing you to specialise and progress in various relevant Tourism and Hospitality subject areas. This course provides a comprehensive understanding of key concepts, strategies, and practices in tourism management, hospitality operations, customer service, event management, and sustainable tourism.
+
+Read more: [https://sbusinesslondon.ac.uk/courses/othm-level-6-diploma-in-tourism-and-hospitality-management](https://sbusinesslondon.ac.uk/courses/othm-level-6-diploma-in-tourism-and-hospitality-management)
