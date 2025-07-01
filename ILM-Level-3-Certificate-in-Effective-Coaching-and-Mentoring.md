@@ -1,0 +1,3 @@
+The [ILM Level 3 Certificate in Effective Coaching and Mentoring](https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-effective-coaching-and-mentoring) course is designed for individuals who are interested in acquiring comprehensive knowledge, developing a wide range of skills, and building confidence in order to effectively coach or mentor people in various professional and personal contexts.
+
+Read more: [https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-effective-coaching-and-mentoring](https://sbusinesslondon.ac.uk/courses/ilm-level-3-certificate-in-effective-coaching-and-mentoring)
