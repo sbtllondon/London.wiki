@@ -1,0 +1,5 @@
+The OTHM Level 7 Diploma in International Business Law is designed to equip learners with advanced knowledge and skills in various branches of law as they pertain to international business. This qualification provides a comprehensive understanding of legal principles and frameworks, focusing on UK and international legal contexts and their application to business practices.
+
+The course empowers learners to analyse complex legal issues related to international business, develop an understanding of commercial trust law, company law, international trade law, intellectual property law, and financial crime law, and apply these principles to real-world scenarios. It also fosters critical research skills and the ability to write on key legal topics.
+
+Read more: [https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-international-business-law](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-international-business-law)
