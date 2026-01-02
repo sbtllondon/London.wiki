@@ -1,0 +1,5 @@
+The [CBIT Advanced Diploma in Leadership Coaching and Mentoring (Level 7)](https://sbusinesslondon.ac.uk/courses/cbit-advanced-diploma-in-leadership-coaching-and-mentoring-level-7), recognised by CMI, provides an in-depth understanding of leadership-focused coaching and mentoring practices. You gain advanced skills in coaching techniques, effective communication, and building mentoring relationships, enabling you to create collaborative and high-performing workplace cultures.
+
+This extensive course is tailored for professionals seeking to advance their expertise in leadership coaching and mentoring, whether within their existing organisation or through assuming a new role. It is also suitable for individuals deeply committed to supporting and empowering others to achieve their objectives and excel in their professional capacities.
+
+Read more: https://sbusinesslondon.ac.uk/courses/cbit-advanced-diploma-in-leadership-coaching-and-mentoring-level-7
