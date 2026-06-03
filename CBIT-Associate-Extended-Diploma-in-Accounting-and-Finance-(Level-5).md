@@ -1,0 +1,3 @@
+The [CBIT Associate Extended Diploma in Accounting and Finance (Level 5)](https://sbusinesslondon.ac.uk/courses/cbit-associate-extended-diploma-in-accounting-and-finance-level-5), recognised by CMI, this course offers a comprehensive understanding of accounting and finance principles essential for effective financial management. It explores financial, management, and corporate accounting, equipping you to record, classify, and interpret financial data accurately.
+
+The curriculum also covers financial planning, investment analysis, risk management, and corporate finance, fostering sound strategic decision-making.
