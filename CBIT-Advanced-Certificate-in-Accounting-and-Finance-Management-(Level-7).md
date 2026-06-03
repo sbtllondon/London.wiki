@@ -1,0 +1,3 @@
+The [CBIT Advanced Certificate in Accounting and Finance Management (Level 7)](https://sbusinesslondon.ac.uk/courses/cbit-advanced-certificate-in-accounting-and-finance-management-level-7), recognised by CMI, offers an in-depth study of contemporary accounting and finance principles for professionals aspiring to leadership roles. It addresses the growing complexity of global finance, combining advanced theoretical frameworks with practical skills essential for senior-level decision-making.
+
+The curriculum prepares you to manage financial operations, including planning, investment analysis, risk management, and corporate finance, with confidence and expertise.
