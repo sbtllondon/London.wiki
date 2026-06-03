@@ -1,0 +1,3 @@
+The [CMI Level 5 Extended Diploma in Management and Leadership](https://sbusinesslondon.ac.uk/courses/cmi-level-5-extended-diploma-in-management-and-leadership) course is designed for practising or aspiring middle managers and leaders at operations, division, departmental or specialist level, who are typically accountable to a senior manager or business owner. Leading and managing individuals and teams to deliver in line with the organisational strategy is the primary role of a practising manager.
+
+You'll develop the core strategic skills and competencies required to manage teams and individuals effectively, enabling you to deliver long-lasting results.
