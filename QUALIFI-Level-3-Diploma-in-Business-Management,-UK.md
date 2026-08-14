@@ -1,0 +1,5 @@
+The purpose of the [Level 3 Diploma in Business Management](https://sbusinesslondon.ac.uk/courses/qualifi-level-3-diploma-in-business-management) course is to offer a career path for learners who want to enhance their skills within the business sector. The course provides a specialised work-related study that offers both broad and in-depth knowledge, along with practical skills essential in the business sector. Additionally, you will have the opportunity to specialise through optional units. The course consists of mandatory units applicable to all business contexts and optional units for you to choose your specialisations.
+
+The course is suitable for everyone, including those engaged in formal work placements or part-time employment. Upon successful completion of the course you will receive a recognised UK Qualification which will allow you to progress to further studies or directly into employment.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/qualifi-level-3-diploma-in-business-management)
