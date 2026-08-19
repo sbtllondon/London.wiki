@@ -1,0 +1,3 @@
+The CBIT Certification in Customer Relationship Management in the Tourism and Hospitality Industry is a specialist short course designed to develop learners' understanding of how effective customer relationship management (CRM) strategies are applied within tourism and hospitality environments to enhance customer satisfaction, service quality, and organisational performance. The course focuses on building long-term customer relationships, delivering personalised experiences, managing customer interactions, and leveraging CRM technologies to support customer-centred service delivery.
+
+Read more:https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-customer-relationship-management-in-th-industry
