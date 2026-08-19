@@ -1,0 +1,3 @@
+The CBIT Certification in Business Integration is a specialist short course designed develop your understanding of how integrated business strategies, processes, and systems are used to improve efficiency and performance. The course focuses on aligning people, data, and technologies across functional areas to support effective decision-making, and sustainable business growth.
+
+Read more: https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certificate-in-business-integration
