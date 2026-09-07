@@ -1,0 +1,3 @@
+The [CBIT Certification in Contemporary Tourism and Hospitality Industry](https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-contemporary-tourism-and-hospitality-industry) is a specialist short course designed to develop your understanding of the structure, operations, and current trends shaping the tourism and hospitality sector within a global competitive environment. The course focuses on industry dynamics, customer experience, service quality, destination management, and the role of tourism and hospitality in supporting economic and performance.
+
+Read more: https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-contemporary-tourism-and-hospitality-industry
