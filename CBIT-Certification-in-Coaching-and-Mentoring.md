@@ -1,0 +1,3 @@
+The CBIT Certification in Coaching and Mentoring is designed for individuals who want to strengthen their ability to guide and support others in professional settings. This course provides a practical foundation in coaching and mentoring principles, equipping learners with the mindset to foster growth and improve performance. You will explore how to build effective coaching relationships, apply mentoring frameworks, give constructive feedback, set development goals, and support individuals to achieve their full potential.
+
+Read more: https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-coaching-and-mentoring
