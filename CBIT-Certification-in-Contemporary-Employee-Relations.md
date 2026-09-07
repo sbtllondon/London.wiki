@@ -1,0 +1,3 @@
+The [CBIT Certification in Contemporary Employee Relations](https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-contemporary-employee-relations) is a specialist short course designed to develop the learner’s understanding of the relationship between employers, employees, and key stakeholders within modern organisations. The short course focuses on current employment practices, legal frameworks, employee voice, conflict management, and the role of employee relations in supporting performance and workplace harmony.
+
+Read more: https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-contemporary-employee-relations
