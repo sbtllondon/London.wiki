@@ -1,0 +1,3 @@
+The [CBIT Certification in Marketing Management](https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-marketing-management) course is a specialised short course is designed to develop your understanding of strategic marketing principles, consumer behaviour, and the tools and techniques used to plan, implement, and evaluate effective marketing strategies. The core of this course requires learners to engage with real-world marketing scenarios, focusing on market analysis, brand positioning, and the development of integrated marketing plans.
+
+Read more: https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-marketing-management
