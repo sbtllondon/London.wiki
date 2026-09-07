@@ -1,0 +1,5 @@
+The QUALIFI Level 7 Diploma in Occupational Health and Safety Management aims to equip managers with advanced occupational health and safety management skills, empowering them to translate organisational strategies into effective operational outcomes.
+
+This course is a reflection of current best practices in Occupational Health and Safety Management and offers you the opportunity to expand your high-level understanding of occupational health and safety in the workplace. The course covers a wide range of multidisciplinary topics, including health and safety management practice, management systems, strategic risk intervention, occupational wellbeing improvement strategies, sustainability, ethics, and advanced research methods. By completing this course, you will emerge as independent, self-directed professional with the tools and drive to continue learning, developing, and reflecting on their practice throughout their careers.
+
+Read more: https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-occupational-health-and-safety-management
