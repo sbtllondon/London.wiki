@@ -1,0 +1,3 @@
+Would you like to pursue a career in the field of law? [QUALIFI Level 7 Diploma in Law](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-law) is the ideal starting point for your career journey and will ensure your access to the first-class education needed to achieve your goals and dreams and to maximise future opportunities          
+
+QUALIFI is the recognised UK Awarding Organisation (AO) regulated in England by the Qualifications and Examinations Regulation (OFQUAL), and the qualifications developed to fit the Regulated Qualifications Framework (RQF) which assures employers, centres and learners of consistent, rigorous, quality standards and valid, valued learning.
