@@ -1,0 +1,5 @@
+The Level 3 Foundation Diploma in People and Organisations is a comprehensive programme that provides you with a fundamental understanding of the dynamics between individuals and organisations. This course covers a range of topics, including human resource management, organisational behaviour, communication skills, and teamwork. You will develop essential knowledge and skills related to managing people within organisations, understanding organisational structures and culture, and promoting effective teamwork and collaboration.
+
+The course covers several modules, which gives you a solid understanding of various topics. This course introduces the relationship between organisational values and organisational culture and behaviour. This course enables you to improve communication skills and personal effectiveness, which will provide a basis for growth in employment or further study.
+
+Read more: https://sbusinesslondon.ac.uk/courses/othm-level-3-foundation-diploma-in-people-and-organisations
