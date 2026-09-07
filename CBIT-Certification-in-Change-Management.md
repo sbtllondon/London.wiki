@@ -1,0 +1,3 @@
+The [CBIT Certification in Change Management](https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-change-management) is a specialist short course designed to develop your understanding of how organisations plan and implement change effectively in dynamic business environments. The core of this course requires you to engage with real-world change scenarios, focusing on change models, stakeholder engagement and managing resistance to change.
+
+Read more: https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-change-management
