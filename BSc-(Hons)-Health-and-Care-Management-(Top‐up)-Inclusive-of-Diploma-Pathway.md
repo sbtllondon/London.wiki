@@ -2,4 +2,6 @@ The [BSc (Hons) Health and Care Management (Top-up) Inclusive of Diploma Pathway
 
 The journey begins with the first phase – [QUALIFI Level 4 Diploma in Health and Social Care](https://sbusinesslondon.ac.uk/courses/qualifi-level-4-diploma-in-health-and-social-care), followed by [QUALIFI Level 5 Diploma in Health and Social Care](https://sbusinesslondon.ac.uk/courses/qualifi-level-5-diploma-in-health-and-social-care), delivered by School of Business and Technology London, which develops your core competencies in areas such as care management, safeguarding, service improvement, and practice. This stage equips you with a strong foundation in leadership principles and prepares you to operate effectively within dynamic care environments.
 
+Upon successful completion, you will progress to the second phase - BSc (Hons) Health and Care Management Top-Up, awarded and delivered by Arden University. This stage focuses on strengthening your ability to apply health and care management knowledge at a strategic level. Graduates are well-prepared for roles in healthcare management and leadership, or for progression to postgraduate study.
+
 Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/bsc-hons-health-and-care-management-top-up-inclusive-of-diploma-pathway)
