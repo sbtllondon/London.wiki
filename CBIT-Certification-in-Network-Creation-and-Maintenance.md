@@ -1,0 +1,3 @@
+The [CBIT Certification in Network Creation and Maintenance](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-network-creation-and-maintenance) is a specialist short course designed for IT professionals who want to deepen their understanding of modern networking environments and develop the practical skills needed to design and maintain network infrastructures. This course provides you with a solid grounding in network fundamentals, the strategic value of well-designed IT networks, and the analytical techniques required to map, assess, and improve network structures.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-network-creation-and-maintenance)
