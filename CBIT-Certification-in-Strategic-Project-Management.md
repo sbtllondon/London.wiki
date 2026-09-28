@@ -1,0 +1,5 @@
+The [CBIT Certification in Strategic Project Management](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-strategic-project-management) is designed for professionals who want to build a strong understanding of how to successfully plan, manage, and deliver projects that align with organisational goals. This course provides you with a solid foundation in strategic project management principles, the importance of effective planning and resource coordination, and the techniques required to lead projects with confidence and efficiency. 
+
+You will explore how to define project objectives, manage project lifecycles, assess risks, allocate resources, and monitor project performance to achieve successful outcomes. By the end of the course, you will be able to apply practical project management strategies, improve decision-making, and contribute to the successful delivery of projects in dynamic professional environments.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-strategic-project-management)
