@@ -1,0 +1,5 @@
+The [MBA Top Up Inclusive of Pathway Diploma](https://sbusinesslondon.ac.uk/courses/mba-top-up-inclusive-of-level-7-pathway-diploma-2) is designed for students and professionals who want to accelerate their progression into senior management and leadership roles across a wide range of industries. This integrated pathway provides a complete academic progression, combining a recognised Level 7 diploma in strategic management and leadership with a final MBA top-up, enabling you to develop both advanced practical expertise and strategic leadership capabilities.
+
+The journey begins with the first phase – [QUALIFI Level 7 Diploma in Strategic Management and Leadership](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-strategic-management-and-leadership), delivered by the School of Business and Technology London. This qualification is ideal for those looking to enhance their professional profile and expand their career opportunities in areas such as strategic management, leadership, finance and organisational development.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/mba-top-up-inclusive-of-level-7-pathway-diploma-2)
