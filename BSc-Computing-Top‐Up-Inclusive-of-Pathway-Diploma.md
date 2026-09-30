@@ -1,1 +1,3 @@
 The [BSc Computing Top-Up Inclusive of Pathway Diploma](https://sbusinesslondon.ac.uk/courses/bsc-computing-top-up-inclusive-of-pathway-diploma) is designed for learners and professionals who want to accelerate their progression into the fast-growing field of information technology and computing. This pathway provides a complete academic progression, combining a recognised Level 4 and Level 5 diploma in IT with a final BSc Computing Top-Up, enabling you to develop advanced digital skills required in today’s technology-driven world.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/bsc-computing-top-up-inclusive-of-pathway-diploma)
