@@ -1,0 +1,5 @@
+The [CBIT Certification in Client Relationship](https://sbusinesslondon.ac.uk/professional-skills-courses/cbit-certification-in-client-relationship) is a specialist short course designed to immerse you in the principles and practices of modern client engagement. The core of this course requires you to actively engage in the process of developing effective communication and appropriate relationship-management approaches specifically tailored to support client satisfaction and organisational growth.
+
+ You will be required to critically evaluate diverse client needs and a wide array of behavioural and market insights. You will articulate your findings, justify your engagement strategies, and demonstrate how your chosen methodologies have led to meaningful improvements in client trust, retention, and business success.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-client-relationship)
