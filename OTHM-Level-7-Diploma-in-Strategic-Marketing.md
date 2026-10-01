@@ -1,0 +1,5 @@
+The [OTHM Level 7 Diploma in Strategic Marketing](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-strategic-marketing) is designed to equip learners with the skills and knowledge necessary to make informed strategic decisions in marketing and branding, helping organisations maintain a competitive edge. This qualification offers a comprehensive understanding of marketing theory, consumer behavior, branding, and digital communication management, integrated with practical, real-time activities to reinforce learning.
+
+The course enables learners to develop advanced strategic marketing management skills, deepening their understanding of consumer behavior and effective branding. Learners will also gain the ability to align marketing strategies with organisational goals, ensuring successfull implementation of business strategies.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-strategic-marketing)
