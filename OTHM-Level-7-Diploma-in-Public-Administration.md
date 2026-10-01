@@ -1,0 +1,5 @@
+The [OTHM Level 7 Diploma in Public Administration](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-public-administration) is designed to equip professionals with the advanced knowledge and skills necessary for effective public service management. This qualification provides a comprehensive understanding of public administration, focusing on the policy process, organisational and human contexts, and the broader social, economic, and political environment that influences public services.
+
+The course empowers learners to analyse complex public management issues, lead change effectively, and develop their ability to manage through networks and partnerships. It prepares learners to meet the challenges of delivering public services amidst increasing pressures, while upholding public service values.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-public-administration)
