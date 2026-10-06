@@ -1,0 +1,3 @@
+The [CBIT Associate Award in Business Management (Level 5)](https://sbusinesslondon.ac.uk/courses/cbit-associate-award-in-business-management-level-5), CMI-recognised, provides you with a strong foundation in the principles and practices of business management. It equips aspiring leaders with the essential knowledge and skills to manage business operations effectively and succeed in mid-level management roles across industries.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-associate-award-in-business-management-level-5)
