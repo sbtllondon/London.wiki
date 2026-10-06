@@ -1,0 +1,3 @@
+The [CBIT Associate Certificate in Coaching and Mentoring (Level 5)](https://sbusinesslondon.ac.uk/courses/cbit-associate-certificate-in-coaching-and-mentoring-level-5), recognised by CMI, equips you with the knowledge and skills to build effective coaching and mentoring relationships. You will delve into core coaching and mentoring competencies, gain practical experience through role-playing and real-world scenarios, and develop the skills needed to foster individual and team performance within your organisation.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-associate-certificate-in-coaching-and-mentoring-level-5)
