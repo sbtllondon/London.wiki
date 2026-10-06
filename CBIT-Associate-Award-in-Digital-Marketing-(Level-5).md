@@ -1,0 +1,3 @@
+The [CBIT Associate Award in Digital Marketing (Level 5)](https://sbusinesslondon.ac.uk/courses/cbit-associate-award-in-digital-marketing-level-5) is a focused, accelerated course designed to equip you with essential skills and foundational knowledge to address immediate digital marketing challenges in today's dynamic business landscape. This concise course covers critical areas including digital marketing fundamentals, social media strategy, and content creation, enabling you to swiftly enter or advance in marketing roles.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-associate-award-in-digital-marketing-level-5)
