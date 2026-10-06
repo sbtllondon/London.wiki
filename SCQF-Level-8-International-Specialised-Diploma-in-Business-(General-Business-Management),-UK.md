@@ -1,0 +1,3 @@
+The [SCQF Level 8 International Specialised Diploma in Business (General Business Management Pathway)](https://sbusinesslondon.ac.uk/courses/scqf-8-international-specialised-diploma-in-business-general-business-management) is designed for learners and aspiring professionals who aim to develop foundational expertise in core business functions and management practices. 
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/scqf-8-international-specialised-diploma-in-business-general-business-management)
