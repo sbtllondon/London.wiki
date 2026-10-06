@@ -1,0 +1,3 @@
+The SCQF Level 7 International Certificate in Business is designed for learners and aspiring professionals who aim to build a strong foundation in business management and develop essential skills required for entry-level roles in a global business environment. This course, awarded by ISDC and delivered by the School of Business and Technology London (SBTL), focuses on developing core knowledge and practical skills across fundamental business functions such as management, marketing, accounting, and economics. 
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/scqf-level-7-international-certificate-in-business)
