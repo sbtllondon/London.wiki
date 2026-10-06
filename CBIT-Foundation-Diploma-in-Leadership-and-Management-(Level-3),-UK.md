@@ -1,0 +1,3 @@
+The [CBIT Foundation Diploma in Leadership and Management (Level 3)](https://sbusinesslondon.ac.uk/courses/cbit-foundation-diploma-in-leadership-and-management-level-3), recognised by CMI, provides a comprehensive introduction to the principles of effective leadership and management. You gain essential knowledge in management practices, leadership development, business operations, financial management, and communication, building a strong foundation for professional growth or further management study.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-foundation-diploma-in-leadership-and-management-level-3)
