@@ -1,0 +1,5 @@
+The [CBIT Advanced Diploma in Strategic Leadership and Management (Level 7)](https://sbusinesslondon.ac.uk/courses/cbit-advanced-diploma-in-strategic-leadership-and-management-level-7), recognised by CMI, is a comprehensive course for ambitious individuals seeking to elevate their strategic leadership and management expertise.
+
+It is particularly suited for professionals currently in managerial roles or demonstrating strong potential for senior leadership positions within their organisations. The course also serves as a pivotal step for experienced managers transitioning into influential, strategic roles and for high-potential individuals preparing for advanced leadership responsibilities.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-advanced-diploma-in-strategic-leadership-and-management-level-7)
