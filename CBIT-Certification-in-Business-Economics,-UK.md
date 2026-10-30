@@ -1,0 +1,4 @@
+The CBIT Certification in Business Economics is a specialist short course designed to develop your understanding of economic principles and how they apply to business decision-making. The core of this course requires you to engage with economic scenarios, focusing on market dynamics, supply and demand, pricing strategies, and the impact of economic factors on business performance. You will critically analyse economic data, assess market conditions, and evaluate how economic trends influence decisions. 
+
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-business-economics)
