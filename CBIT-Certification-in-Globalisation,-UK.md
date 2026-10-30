@@ -1,0 +1,3 @@
+The [CBIT Certification in Globalisation](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-globalisation) is a specialist short course designed to develop the learner’s understanding of how global economy, politics, and culture forces influence business strategy. The core of this course requires learners to engage with real-world global scenarios, focusing on international markets, global trade, cross-cultural management, and the impact of globalisation on business operations.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-globalisation)
