@@ -1,0 +1,3 @@
+The [CBIT Certification in Team Performance Optimisation](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-team-performance-optimisation) is a specialist short course designed to develop the understanding of how high-performing teams are built, managed and continuously improved to achieve organisational objectives. The core of this course requires you to engage with practical team management scenarios, focusing on performance improvement strategies, team dynamics, collaboration, communication, and productivity enhancement.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-certification-in-team-performance-optimisation)
