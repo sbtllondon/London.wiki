@@ -1,0 +1,7 @@
+The [EduQual Certificate in Business and Management: Accounting (SCQF Level 7) ](https://sbusinesslondon.ac.uk/courses/eduqual-certificate-in-business-and-management-accounting-scqf-level-7)gives learners the knowledge and skills to understand the models, tools and techniques used in the accounting field of business and management.
+
+Completed in 6 to 8 months, you will explore key areas of accounting and business, including cost analysis, management accounting, statistical methods and the factors that influence organisational performance. You will develop an understanding of how financial data is recorded, analysed and interpreted, how costs and resources are managed, and how businesses use financial and economic information to support decision-making. Together, these topics build a foundation for pursuing a career in accounting and related business roles.
+
+Awarded by EduQual and credit-rated at SCQF Level 7 (RQF-equivalent Level 4), it is mapped to the National Occupational Standards for business and management (accounting). Holders may be considered by UK Higher Education Institutions for progression, with advanced standing, onto degree programmes.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/eduqual-certificate-in-business-and-management-accounting-scqf-level-7)
