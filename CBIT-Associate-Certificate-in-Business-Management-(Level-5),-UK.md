@@ -1,0 +1,5 @@
+The [CBIT Associate Certificate in Business Management (Level 5)](https://sbusinesslondon.ac.uk/courses/cbit-associate-certificate-in-business-management-level-5), is designed for managers and aspiring managers who want to build middle-level expertise in business management practice, strengthening their understanding of organisational behaviour, leadership, strategy, and operations in a dynamic business environment.
+
+Completed in 6 to 8 months, you will explore how people behave at work, marketing, finance, and operations, ethics and sustainability, leading change and teams, and business strategy. Through applied learning, you will build the knowledge and practical capability needed to lead teams, manage resources, and support sound strategic decision-making.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/cbit-associate-certificate-in-business-management-level-5)
