@@ -1,0 +1,5 @@
+The [QUALIFI Level 7 Diploma in Strategic Marketing](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-strategic-marketing) is designed for those who want to build specialist, postgraduate-level expertise in marketing, strengthening their understanding of market analysis, brand strategy and customer engagement in a competitive global marketplace.
+
+Completed in 8 to 10 months, you will learn how organisations plan marketing strategy, build brands and create value for customers, using real-world case studies to develop practical skills. You will build the advanced knowledge and practical capability to analyse markets and lead effective, data-informed marketing decisions.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/qualifi-level-7-diploma-in-strategic-marketing)
