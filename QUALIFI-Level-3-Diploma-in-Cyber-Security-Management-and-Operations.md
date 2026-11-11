@@ -1,0 +1,5 @@
+The QUALIFI Level 3 Diploma in Cyber Security Management and Operations is designed for those who want to build foundation-level expertise in protecting digital systems and information, strengthening their understanding of cyber threats, security controls and risk in a connected world.
+
+Completed in 8 to 10 months, you will learn how organisations identify vulnerabilities, defend their networks and respond to security incidents, using real-world case studies to build the practical skills to recognise common attacks, apply security best practice and support day-to-day security operations. You will build the technical knowledge and practical capability needed to help keep data and systems safe.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/qualifi-level-3-diploma-in-cyber-scrty-mngmt-and-optns)
