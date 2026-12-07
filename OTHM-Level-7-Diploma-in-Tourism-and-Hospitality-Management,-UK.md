@@ -1,0 +1,5 @@
+The OTHM Level 7 Diploma in Tourism and Hospitality Management is designed for people who want to manage and lead in hotels, travel, events and leisure. It covers strategy and marketing, destination management, tourism policy, digital tourism and organisational behaviour, and gives you the skills to solve complex management problems at a senior level.
+
+Completed in 8 to 10 months, you will learn how tourism and hospitality businesses plan their strategy and market their services. You will also look at how destinations are managed, how governments shape tourism and how digital tools are changing the industry. Along the way, you will study how people behave in organisations worldwide and develop the research skills to investigate an industry issue.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-tourism-and-hospitality-management)
