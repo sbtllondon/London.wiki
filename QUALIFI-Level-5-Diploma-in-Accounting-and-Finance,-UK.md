@@ -1,0 +1,5 @@
+The QUALIFI Level 5 Diploma in Accounting and Finance is designed for those who want to build intermediate-level expertise in accounting and business practice, strengthening their understanding of financial reporting, management accounting and risk in a dynamic business environment.
+
+Completed in 8 to 10 months, you will learn how businesses plan their strategy, manage their money and report on their performance, using real-world case studies to build the practical skills to budget, assess investments and make confident financial decisions. You will build the technical knowledge and practical capability needed to record, classify and interpret financial data accurately and to support sound strategic decision-making.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/qualifi-level-5-diploma-in-accounting-and-finance)
