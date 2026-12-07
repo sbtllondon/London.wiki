@@ -1,0 +1,5 @@
+The QUALIFI Level 3 Diploma in Accounting and Finance is designed for those who want to build foundation-level expertise in accounting and business practice, strengthening their understanding of bookkeeping, financial reporting and the role of finance in business.
+
+Completed in 8 to 10 months, you will learn how businesses record transactions, manage their money and report on their performance, using real-world case studies to build the practical skills to prepare basic accounts, interpret financial information and support everyday financial decisions. You will develop the technical knowledge and practical capability needed to record, classify and present financial data accurately.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/qualifi-level-3-diploma-in-accounting-and-finance)
