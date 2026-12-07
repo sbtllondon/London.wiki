@@ -1,0 +1,5 @@
+The [QUALIFI Level 4 Diploma in IT E-commerce](https://sbusinesslondon.ac.uk/courses/qualifi-level-4-diploma-in-it-e-commerce) is designed for those who want to build intermediate-level expertise in online business and digital trading, strengthening their understanding of e-commerce platforms, digital marketing and secure online transactions.
+
+Completed in 8 to 10 months, you will learn how online businesses are set up, managed and promoted, using real-world case studies to build the practical skills to develop e-commerce solutions, understand customer behaviour online and manage digital operations. You will develop the technical knowledge and practical capability needed to support and grow an online business.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/qualifi-level-4-diploma-in-it-e-commerce)
