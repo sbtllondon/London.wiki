@@ -1,0 +1,5 @@
+The [CMI Level 3 Award in Managing AI Adoption](https://sbusinesslondon.ac.uk/courses/cmi-level-3-award-in-managing-ai-adoption-1) is ideal for team leaders and first-line managers helping their teams adapt to artificial intelligence at work. It builds the knowledge and practical skills needed to understand AI adoption, support colleagues through change, and encourage responsible use of new technology within teams.
+
+Over 2 to 3 months, you will gain a clear understanding of what managing AI adoption involves. You will learn how to support your team, communicate change effectively, and contribute to responsible, well-managed use of new technology. The course lays a solid groundwork for guiding your team through technological change.
+
+Read more:[[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-3-award-in-managing-ai-adoption-1)
