@@ -1,0 +1,5 @@
+The [CMI Level 7 Certificate in Strategic Management and Leadership Practice with Embedded CMgr](https://sbusinesslondon.ac.uk/courses/cmi-level-7-certificate-in-strategic-management-and-leadership-practice-embedded-cmgr) is designed for senior managers and directors who want to strengthen their strategic leadership skills and work towards Chartered Manager (CMgr) status alongside their qualification. The course helps you develop the knowledge and practical skills to lead with vision and influence.
+
+Over 3 to 6 months, you will gain a clear understanding of what effective strategic management and leadership involves. You will learn how to lead organisational change, apply strategic analysis, and develop leaders and cultures that sustain performance, while building the evidence needed for Chartered Manager recognition. The course lays a solid groundwork for executive responsibilities with confidence.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-7-certificate-in-strategic-management-and-leadership-practice-embedded-cmgr)
