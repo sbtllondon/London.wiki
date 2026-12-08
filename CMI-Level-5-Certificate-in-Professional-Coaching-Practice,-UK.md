@@ -1,0 +1,5 @@
+The [CMI Level 5 Certificate in Professional Coaching Practice](https://sbusinesslondon.ac.uk/courses/cmi-level-5-certfcate-in-professional-coaching-practice) is ideal for experienced managers, aspiring coaches and developing leaders who want to coach professionally and support others' growth. It builds the knowledge and practical skills needed to apply coaching models, build trusted coaching relationships, and help individuals achieve meaningful, lasting change in their practice.
+
+Over 3 to 6 months, you will gain a thorough understanding of effective professional coaching practice. You will learn how to apply coaching models and build trust to support individuals in achieving meaningful, lasting change. The course lays a solid groundwork for delivering professional coaching with confidence and care.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-5-certificate-in-professional-coaching-practice)
