@@ -1,0 +1,4 @@
+The [CMI Level 5 Certificate in Management Consulting Practice](https://sbusinesslondon.ac.uk/courses/cmi-level-5-certificate-in-management-consulting-practice) is ideal for experienced managers and aspiring consultants who want to apply consulting skills to real organisational challenges. It builds the knowledge and practical skills needed to plan and carry out consulting work, engage clients and stakeholders, and recommend practical, evidence-based solutions that add value.
+
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-5-certificate-in-management-consulting-practice)
