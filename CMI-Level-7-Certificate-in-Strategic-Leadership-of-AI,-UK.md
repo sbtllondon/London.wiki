@@ -1,0 +1,5 @@
+The [CMI Level 7 Certificate in Strategic Leadership of AI](https://sbusinesslondon.ac.uk/courses/cmi-level-7-certificate-in-strategic-leadership-of-ai-1) is ideal for senior leaders who want a deeper understanding of how to direct and govern AI within their organisations. It builds the knowledge and practical skills needed to lead AI-driven change at a strategic level.
+
+Over 3 to 6 months, you will gain a clear understanding of what effective strategic AI leadership involves. You will learn how to shape AI strategy, manage organisational and ethical risk, and lead people through significant transformation. The course lays a solid groundwork for leading in an AI-enabled world with confidence.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-7-certificate-in-strategic-leadership-of-ai-1)
