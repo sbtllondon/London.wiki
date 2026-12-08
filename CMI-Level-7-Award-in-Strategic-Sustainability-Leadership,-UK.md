@@ -1,0 +1,5 @@
+The [CMI Level 7 Award in Strategic Sustainability Leadership](https://sbusinesslondon.ac.uk/courses/cmi-level-7-award-in-strategic-sustainability-leadership) is ideal for senior leaders who want to place sustainability at the heart of organisational strategy. It builds the knowledge and practical skills needed to lead long-term environmental and social change.
+
+Over 2 to 3 months, you will gain a clear understanding of what effective sustainability leadership involves at a strategic level. You will learn how to align strategy with sustainability goals, influence stakeholders, and manage risk and opportunity. The course lays a solid groundwork for leading sustainable organisations with confidence.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-7-award-in-strategic-sustainability-leadership)
