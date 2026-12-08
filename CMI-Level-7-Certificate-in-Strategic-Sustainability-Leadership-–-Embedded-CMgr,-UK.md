@@ -1,0 +1,5 @@
+The [CMI Level 7 Certificate in Strategic Sustainability Leadership with Embedded Chartered Manager](https://sbusinesslondon.ac.uk/courses/cmi-level-7-certificate-in-strategic-sustainability-leadership-embedded-cmgr) (CMgr) is ideal for senior leaders who want to drive sustainability across their organisations at a strategic level while working towards Chartered Manager (CMgr) status. It builds the knowledge and practical skills needed to turn sustainability ambitions into lasting organisational change.
+
+Over 3 to 6 months, you will gain a clear understanding of what effective strategic sustainability leadership involves. You will learn how to embed sustainability in strategy and governance, engage diverse stakeholders, and measure and report on impact, while building the evidence needed for Chartered Manager recognition. The course lays a solid groundwork for leading sustainable organisations with confidence.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/cmi-level-7-certificate-in-strategic-sustainability-leadership-embedded-cmgr)
