@@ -1,0 +1,3 @@
+The [QUALIFI Level 3 Extended Diploma in Business Management](https://sbusinesslondon.ac.uk/courses/qualifi-level-3-extended-diploma-in-business-management) is designed for individuals looking to strengthen their knowledge of business and management practice and progress into roles involving team supervision, business operations and organisational support. It develops an understanding of how organisations operate, how to work effectively with others and how to maintain good business standards.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/brochure/qualifi-level-3-extended-diploma-in-business-management)
