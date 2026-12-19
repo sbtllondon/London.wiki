@@ -1,0 +1,5 @@
+The OTHM Level 7 Diploma in Artificial Intelligence is designed for people who want to understand how AI works and use it to solve real problems. It covers the main ideas behind AI, deep learning, intelligent agents, ethics and sustainability, and gives you the skills to work in AI research and development at a senior level.
+
+Completed in 8 to 10 months, you will learn how AI systems are built and how they learn from data. You will also look at how intelligent agents make decisions and how AI can help tackle sustainability challenges. Fairness and ethics run through the course, so you will think carefully about how AI affects people and society, and learn the research skills to look into AI topics in depth.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/courses/othm-level-7-diploma-in-artificial-intelligence)
