@@ -1,0 +1,1 @@
+The OTHM Level 3 Foundation Diploma in People and Organisations is designed for people who want to understand how organisations work and how people are managed within them. It covers key areas of people and organisations, including organisational structure and culture, planning, human resources, teamwork, and leadership.
