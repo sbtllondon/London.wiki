@@ -1,0 +1,5 @@
+The QUALIFI Level 8 Diploma in Strategic Management and Leadership is designed for individuals looking to strengthen their expert knowledge of strategy and leadership and progress into roles involving executive direction, organisational transformation and strategic research. It develops an understanding of how complex organisations are led and how long-term strategy is shaped.
+
+Completed in 8 to 10 months, it will help you explore key areas of strategic management, including advanced strategic theory, transformation leadership, global governance, ethical leadership and critical research methods. Through practical scenarios, you will develop the ability to analyse complex challenges and contribute to sustained organisational success.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/brochure/qualifi-level-8-diploma-in-strategic-management-and-leadership)
