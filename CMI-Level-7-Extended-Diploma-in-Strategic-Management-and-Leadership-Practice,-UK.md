@@ -1,0 +1,5 @@
+The [CMI Level 7 Extended Diploma in Strategic Management and Leadership Practice](https://sbusinesslondon.ac.uk/courses/cmi-level-7-extended-diploma-in-strategic-management-and-leadership-practice) is designed for senior managers and directors who want the broadest and most in-depth programme of strategic leadership development. It develops the knowledge and skills needed to lead at the highest level and shape long-term organisational success.
+
+Delivered in 12 to 14 months, this course will help you develop a thorough understanding of strategic leadership, learn how to set organisational vision, lead large-scale change, manage complex challenges and build resilient, high-performing cultures. It provides a foundation for executive leadership roles.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/brochure/cmi-level-7-extended-diploma-in-strategic-management-and-leadership-practice)
