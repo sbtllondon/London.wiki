@@ -1,0 +1,5 @@
+The [QUALIFI Level 4 Diploma in Cyber Security](https://sbusinesslondon.ac.uk/courses/qualifi-level-4-diploma-in-cybersecurity) is designed for individuals looking to strengthen their knowledge of cyber security practice and progress into roles involving security analysis, network security and team leadership. It develops an understanding of how organisations assess cyber risk, how to apply security controls and how to maintain effective security standards.
+
+The course, completed in 8 to 10 months, will help you explore key areas of cyber security, including threats and vulnerabilities, security frameworks, risk management, incident response and governance. Through practical scenarios, you will develop the ability to understand security requirements, contribute to effective security operations and support the protection of data and systems in organisational settings.
+
+Read more: [[text](url)](https://sbusinesslondon.ac.uk/brochure/qualifi-level-4-diploma-in-cybersecurity)
